@@ -11,7 +11,7 @@ Todo el resto de la documentación lo encontrarás en:
 ## Empezando
 * [[Instalación]]
 * [[Compatibilidad]]
-* [[Funciones actuales]]
+* [[Configuración]]
 
 ## Descargas
 * [Descargas](https://github.com/Cadiducho/40ServidoresMC/releases)

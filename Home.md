@@ -14,8 +14,8 @@ Todo el resto de la documentación lo encontrarás en:
 * [[Funciones actuales]]
 
 ## Descargas
-* [Descargas](http://www.glowstone.net/downloads/)
-* [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
+* [Descargas](https://github.com/Cadiducho/40ServidoresMC/releases)
+* [Changelog](https://github.com/Cadiducho/40ServidoresMC/commits/master)
 
 ## Desarrolladores
-* [Contribuir](https://github.com/GlowstoneMC/Glowstone/blob/master/CONTRIBUTING.md)
+* [Contribuir](https://github.com/Cadiducho/40ServidoresMC/blob/master/CONTRIBUTING.md)

@@ -15,7 +15,7 @@ Todo el resto de la documentación lo encontrarás en:
 * [[Comandos]]
 
 ## Descargas
-* [Descargas (Todas)](https://github.com/Cadiducho/40ServidoresMC/releases) ▲ [Descarga (Recomendada)](https://github.com/Cadiducho/40ServidoresMC/releases/tag/v1.0.5)
+* [Descargas (Todas)](https://github.com/Cadiducho/40ServidoresMC/releases) ▲ [Descarga (Recomendada)](https://github.com/Cadiducho/40ServidoresMC/releases/tag/v1.1)
 * [Changelog](https://github.com/Cadiducho/40ServidoresMC/commits/master)
 
 ## Desarrolladores

@@ -11,7 +11,6 @@ La lista de comandos que tiene el plugin, y sus funciones resumidas:
 * Aliases: actualizar40, upd40
 * Permisos: "40servidores.actualizar"
 * Función: Verificar la versión del plugin instalada teniendo el cuenta la versión de Minecraft del Servidor; y obtener un changelog resumido
-
 * Ejecutado desde consola: Sí es posible
 
 ##/reload40

@@ -1,7 +1,7 @@
 Bienvenido a la Wiki de 40ServidoresMC (Bukkit)! 
 
 Este plugin es un enlace a vuestros servidores que figuren en el Raking de [40ServidoresMC](http://www.40servidoresmc.es/).
-Actualmente el plugin está testeado en `Spigot-1.8-R0.1` y `Glowstone-#111`
+Actualmente el plugin está testeado en `Spigot-1.8.7-R0.1` y `Spigot-1.8.8-R0.1`
 
 Y recuerda! El plugin es  OpenSource! Visita la página de `Colaboración` más adelante y contribuye si quieres mejorar algo!
 Si has encontrado algún bug o tienes sugerencias, no dudes en enviarnoslo al [IssueTracker](https://github.com/Cadiducho/40ServidoresMC/issues)

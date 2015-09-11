@@ -1,4 +1,5 @@
 Con el paso de versión y debido a numerosos errores, el soporte de items ha sido eliminado. Para paliar esto, se recomienda transformar esto a comandos del estilo /give o /i (Soportando todo tipo de argumentos para nombres, metadatos, lores etc.)
+
 Si bien antes existia:
 ![Config antigua](http://i.imgur.com/zCp5Kj1.png)
 ahora existe:

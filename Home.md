@@ -19,7 +19,7 @@ Todo el resto de la documentación lo encontrarás en:
 
 ## Descargas
 * [Descargas (Todas)](https://github.com/Cadiducho/40ServidoresMC/releases) ▲ [Descarga (Recomendada)](https://github.com/Cadiducho/40ServidoresMC/releases/tag/v2.0)
-* [Changelog](https://github.com/Cadiducho/40ServidoresMC/commits/2.0)
+* [Changelog (Commits)](https://github.com/Cadiducho/40ServidoresMC/commits/2.0) [Changelog (v2.0)(https://github.com/Cadiducho/40ServidoresMC/releases/tag/v2.0)
 
 ## Desarrolladores
 * [Contribuir](https://github.com/Cadiducho/40ServidoresMC/blob/master/CONTRIBUTING.md)

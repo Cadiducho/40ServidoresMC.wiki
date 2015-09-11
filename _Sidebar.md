@@ -1,5 +1,3 @@
-[[Glowstone Wiki|Home]]
-
 Usando el plugin:
 
 * [[Instalación]]

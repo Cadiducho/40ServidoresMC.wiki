@@ -1,7 +1,7 @@
 Usando el plugin:
 
 * [[Instalación]]
-* [[Compatibilidad]]
+* [[Compatibilidad con Minecraft]]
 * [[Configuración]]
 * [[Comandos]]
 * [Descargas](https://github.com/Cadiducho/40ServidoresMC/releases)

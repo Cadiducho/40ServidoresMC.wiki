@@ -1,6 +1,7 @@
 Usando el plugin:
 
 * [[Instalación]]
+* [[Compatibilidad con Java]]
 * [[Compatibilidad con Minecraft]]
 * [[Configuración]]
 * [[Comandos]]

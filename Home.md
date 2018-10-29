@@ -10,7 +10,7 @@ Todo el resto de la documentación lo encontrarás en:
 
 ## Empezando
 * [[Instalación]]
-* [[Compatibilidad]]
+* [[Compatibilidad con Minecraft]]
 * [[Configuración]]
 * [[Comandos]]
 
